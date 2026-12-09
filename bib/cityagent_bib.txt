@@ -1,0 +1,6 @@
+@article{li2026building,
+  title   = {Building New York City with Agents},
+  author  = {Li, Zizhang and Esteves, Carlos and Wang, Haochen and Ho{\l}y{\'n}ski, Aleksander and Snavely, Noah and Wu, Jiajun and Makadia, Ameesh},
+  journal = {arXiv preprint arXiv:2612.07444},
+  year    = {2026}
+}
